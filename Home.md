@@ -1,4 +1,3 @@
-# Grammophone.SVM.Validator
 This is an example WPF application using the [Grammophone.SVM](https://github.com/grammophone/Grammophone.SVM) library to train and validate binary classifiers over sparse vector inputs. For training and validation, it consumes two-class data files in [LIBSVM](https://github.com/cjlin1/libsvm) format.
 
 This project requires the following projects being in sibling directories:
